@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "compression",
+  "version": "${version}",
+
+  "name": "Compression",
+  "description": "Let's you have more blocks in one block.",
+  "authors": [
+    "Bread (with a lot of help)"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+
+	"icon": "icon.png",
+  "license": "CC0-1.0",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cursedbread.compression.CompressionMain"
+    ],
+		"beforeGameStart": [
+			"cursedbread.compression.CompressionMain"
+		],
+		"afterGameStart": [
+			"cursedbread.compression.CompressionMain"
+		],
+		"recipesReady": [
+			"cursedbread.compression.CompressionCrafts"
+		],
+		"initModels": [
+			"cursedbread.compression.CompressionModels"
+		],
+		"client": [
+			"cursedbread.compression.CompressionMain"
+		]
+	},
+  "mixins": [
+      "compression.mixins.json"
+  ],
+
+  "depends": {
+		"minecraft": "*",
+    "fabricloader": ">=0.15.5"
+  },
+  "suggests": {
+  }
+}
